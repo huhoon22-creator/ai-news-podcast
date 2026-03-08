@@ -3,13 +3,13 @@
   <channel>
     <title>AIニュース日本語まとめ</title>
     <description>海外の最新AIニュースを日本語で毎日お届けするポッドキャスト。ながら聴きで最新AI情報をキャッチアップ！</description>
-    <link>https://your-github-username.github.io/ai-news-podcast</link>
+    <link>https://huhoon22-creator.github.io/ai-news-podcast</link>
     <language>ja</language>
-    <lastBuildDate>Sun, 08 Mar 2026 06:04:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 08 Mar 2026 07:17:55 +0000</lastBuildDate>
     <itunes:author>AIニュースBot</itunes:author>
     <itunes:summary>海外の最新AIニュースを日本語で毎日お届けするポッドキャスト。ながら聴きで最新AI情報をキャッチアップ！</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://your-github-username.github.io/ai-news-podcast/cover.jpg"/>
+    <itunes:image href="https://huhoon22-creator.github.io/ai-news-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:owner>
       <itunes:name>AIニュースBot</itunes:name>
@@ -25,8 +25,8 @@
 以上、今日のAIニュースでした。
 次回もお楽しみに。</description>
       <pubDate>Sun, 08 Mar 2026 06:04:05 +0000</pubDate>
-      <guid>https://your-github-username.github.io/ai-news-podcast/audio/episode_20260308_150352.wav</guid>
-      <enclosure url="https://your-github-username.github.io/ai-news-podcast/audio/episode_20260308_150352.wav" type="audio/wav" length="911404"/>
+      <guid>https://huhoon22-creator.github.io/ai-news-podcast/audio/episode_20260308_150352.wav</guid>
+      <enclosure url="https://huhoon22-creator.github.io/ai-news-podcast/audio/episode_20260308_150352.wav" type="audio/wav" length="911404"/>
       <itunes:title>【AIニュース】03/08 - Grammarly’s ‘expert review’ is just missing the ac</itunes:title>
       <itunes:summary>本日のAIニュースをお届けします。
 
